@@ -1,15 +1,17 @@
-<h1 align="center">Niyitanga Honore</h1>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:8250DF&height=190&section=header&text=Niyitanga%20Honore&fontColor=ffffff&fontSize=46&fontAlignY=36&animation=fadeIn" alt="Niyitanga Honore"/>
+</p>
 
 <p align="center">
-  <b>Full-Stack Developer</b> &nbsp;·&nbsp; <b>Security Engineer</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=620&height=40&lines=Full-Stack+Developer;Security+Engineer;I+build+web+platforms...;...then+I+try+to+break+them." alt="Full-Stack Developer · Security Engineer — I build web platforms, then I try to break them."/>
   <br/>
   <sub>Kigali, Rwanda 🇷🇼</sub>
 </p>
 
-<p align="center"><i>I build web platforms — then I try to break them.</i></p>
-
 <p align="center">
-  <a href="https://portfolio-brown-ten-65.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0969DA?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+  <!-- Portfolio: the old Vercel deployment (portfolio-brown-ten-65) no longer exists. Put the new URL here and delete the comment markers
+  <a href="https://YOUR-PORTFOLIO-URL"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0969DA?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+  -->
   <a href="mailto:niyitanganihonor@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://www.instagram.com/nihonor"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
   <!-- Add LinkedIn: replace YOUR-HANDLE and delete the comment markers
@@ -30,16 +32,32 @@
 
 ---
 
-### 📌 Selected work
+### 📌 Best projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[SHAPE Potential Africa](https://github.com/nihonor/shape-potential-africa--spa--platform)** · [live ↗](https://shape-potential-africa-spa-platform.vercel.app) | Pan-African platform for e-learning, startup pitch sandboxes, agri-market access and M&E governance | Next.js · TypeScript |
+| **[Repo Malware Scanner](https://github.com/nihonor/pollikiller)** · [download ↗](https://github.com/nihonor/pollikiller/releases/latest) | Desktop app that finds and cleans up a hidden-loader malware spreading through force-pushed git commits — shipped as ready-to-run builds for Windows, Linux and macOS | Python |
+| **[SHAPE Potential Africa](https://github.com/nihonor/shape-potential-africa--spa--platform)** | Pan-African platform for e-learning, startup pitch sandboxes, agri-market access and M&E governance | Next.js · TypeScript |
 | **[AgroVolve](https://github.com/nihonor/agro-volve-project)** | Agri-tech platform — API backend plus a cross-platform farmer mobile app | TypeScript · Java · Kotlin |
 | **[ANPR](https://github.com/nihonor/anpr)** | Number-plate recognition pipeline: detection → alignment → OCR → validation → temporal smoothing | Python · OpenCV · Tesseract |
 | **[FaceLocking](https://github.com/nihonor/face-locking-updated)** | Real-time face recognition and subject locking with ArcFace embeddings, head-pose and expression tracking | Python · ONNX · MediaPipe |
 | **[Taxplus Chambers](https://github.com/nihonor/taxplus-website)** · [live ↗](https://taxplus-website.vercel.app) | Marketing site for a corporate and tax law firm in Kigali | Next.js · TypeScript |
 | **[Vehicle ML Dashboard](https://github.com/nihonor/vehicle_ml_dashboard)** | Interactive analytics dashboard over vehicle data | Django · pandas · Plotly |
+
+<details>
+<summary><b>More things I've built</b></summary>
+<br/>
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[AI Task Manager](https://github.com/nihonor/ai-task-manager)** | Task-management backend with AI-assisted assignment, real-time notifications, gamification and analytics | Node.js · Express · MongoDB |
+| **[My Journal](https://github.com/nihonor/my-journal-front)** · [live ↗](https://my-journal-front.vercel.app) | Personal journaling app with its own [API](https://github.com/nihonor/my-journal-back) | Next.js · TypeScript |
+| **[Face Tracking + Servo](https://github.com/nihonor/face-tracking-with-mqtt-and-servo-main)** | Face recognition and locking wired to a servo over MQTT | Python · ONNX · MQTT |
+| **[Printed Text Scanner](https://github.com/nihonor/text-extractor)** | Desktop GUI to load an image or webcam frame, draw a region and OCR the printed text | Python · PyQt5 · Tesseract |
+| **[Voting DApp](https://github.com/nihonor/voting_system_blockchain)** | Decentralised voting with MetaMask wallets on a local chain | Solidity · Truffle · Web3.js |
+| **[Bulb Scheduler](https://github.com/nihonor/bulb-scheduler)** | Web UI that schedules a smart bulb on and off over MQTT | Python · MQTT |
+
+</details>
 
 ---
 
@@ -69,9 +87,28 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=nihonor&theme=github-dark-blue&hide_border=true">
+    <img width="480" src="https://streak-stats.demolab.com?user=nihonor&theme=default&hide_border=true" alt="Contribution streak for nihonor"/>
+  </picture>
+</p>
+
+<!-- Snake: drawn daily by .github/workflows/snake.yml into the "output" branch -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nihonor/nihonor/output/github-contribution-grid-snake-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/nihonor/nihonor/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph"/>
+  </picture>
+</p>
+
 ---
 
 <p align="center">
   <sub>Open to collaborating on security-minded web products and applied computer vision.<br/>
   Reach me at <a href="mailto:niyitanganihonor@gmail.com">niyitanganihonor@gmail.com</a></sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:8250DF&height=110&section=footer" alt=""/>
 </p>
